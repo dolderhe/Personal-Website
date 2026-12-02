@@ -1,4 +1,108 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+nav{
+    background-color: #3e75999d;
+    font-family: Merriweather;
+    display: grid;
+    grid-template-columns: 20% 80%;
+    gap: 5px;
+    align-items: center;
+
+}
+
+#site-name{
+    display: flex;
+    flex-flow: nowrap;
+}
+
+
+
+#nav-buttons{
+    grid-column: 2;
+    display: flex;
+    justify-content: center;
+    align-content: space-around;
+}
+
+nav h1{
+    padding-top: 20px;
+    margin-left: 20px;
+    color: #a37c40;
+    text-shadow: -1px 1px black;
+}
+
+#logo-img {
+    margin-top: 3px;
+    width: 100px;
+    height: 75px;
+
+    /*
+    color
+    tak webkit tak stroke thikness color
+    paint tak order stroke fill
+    font tak weight*/
+}
+
+#catalog{
+    
+}
+
+#add-review{
+    
+}
+#add-book{
+
+}
+
+
+@keyframes scroll {
+  from {background-position-x: 0%; height: 200px;}
+  to {background-position-x: 518.5%; height: 200px;}
+}
+
+
+main{
+    margin: 0;
+    background-color: #ECDDAD;
+    
+
+}
+
+#shelf1{
+    background-image: url("../images/the_moving_shelf.png");
+    background-repeat: repeat-x;
+    animation: scroll 10s linear infinite normal;
+    margin-top: 10px;
+}
+
+#shelf1 p{
+    font-size: 5px;
+}
+
+#shelf2{
+    background-image: url("../images/the_moving_shelf.png");
+    background-repeat: repeat-x;
+    animation: scroll 10s linear infinite reverse;
+}
+
+#shelf3{
+    background-image: url("../images/moving_shelf_2.png");
+    background-repeat: repeat-x;
+    animation: scroll 10s linear infinite normal;
+}
+
+/* #background-img{
+    background-image: url("../images/flowing_bookshelf_background.png");
+    margin-top: -25px;
+    width: 100%;
+    height: auto;
+}
+
+
 img{
-    height: 50px;
-    width: 50px;
+    height: 75px;
+    width: 100%;
 }
