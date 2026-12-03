@@ -59,50 +59,78 @@ nav h1{
 
 
 @keyframes scroll {
-  from {background-position-x: 0%; height: 200px;}
-  to {background-position-x: 518.5%; height: 200px;}
+  from {background-position-x: 0%; height: 150px;}
+  to {background-position-x: 518.5%; height: 150px;}
 }
 
 
 main{
     margin: 0;
     background-color: #ECDDAD;
-    
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-align: center;
 
 }
 
 #shelf1{
     background-image: url("../images/the_moving_shelf.png");
     background-repeat: repeat-x;
-    animation: scroll 10s linear infinite normal;
-    margin-top: 10px;
+    animation: scroll 30s linear infinite normal;
+    padding-top: 10px;
+    
+    text-align: center;
+    align-content: center;
 }
 
-#shelf1 p{
-    font-size: 5px;
+main p{
+    text-align: center;
+    margin: 7.5px 150px;
+}
+
+#intro {
+    background-color: #a37b40dc;
+    margin-left: 36%;
+    margin-right: 36%;
+    padding-top: 4px;
+    padding-bottom: 4px;
+    border: #a37c40 solid;
+    border-radius: 10%;
+    color: #a6d8d4;
 }
 
 #shelf2{
-    background-image: url("../images/the_moving_shelf.png");
+    background-image: url("../images/moving_shelf_3.png");
     background-repeat: repeat-x;
-    animation: scroll 10s linear infinite reverse;
+    animation: scroll 60s linear infinite reverse;
 }
 
 #shelf3{
     background-image: url("../images/moving_shelf_2.png");
     background-repeat: repeat-x;
-    animation: scroll 10s linear infinite normal;
+    animation: scroll 40s linear infinite normal;
+    margin-bottom: -200px;
 }
 
-/* #background-img{
-    background-image: url("../images/flowing_bookshelf_background.png");
-    margin-top: -25px;
-    width: 100%;
-    height: auto;
+#menu{
+    background-image: url("../images/library-card.png");
+    margin-left: -25px;
+    height: 900px;
+}
+#menu p{
+    margin-top:5px;
+    color: #ECDDAD;
+}
+#menu h4{
+    margin-top: 260px;
+    margin-left: 400px;
+    padding-right: 540px;
 }
 
+#full-catalog-button{
+    margin-top: 70px;
+    margin-left: -270px;
+}
 
-img{
-    height: 75px;
-    width: 100%;
+#add-book-button{
+    margin-left: 0px;
 }
