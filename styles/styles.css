@@ -7,7 +7,7 @@ nav{
     background-color: #3e75999d;
     font-family: Merriweather;
     display: grid;
-    grid-template-columns: 20% 80%;
+    grid-template-columns: auto 1fr;
     gap: 5px;
     align-items: center;
 
@@ -59,10 +59,38 @@ nav h1{
 
 
 @keyframes scroll {
-  from {background-position-x: 0%; height: 150px;}
-  to {background-position-x: 518.5%; height: 150px;}
+    from {
+        background-position-x: 0;
+    }
+    to {
+        background-position-x: var(--shelf-width);
+    }
 }
 
+#shelf1{
+    --shelf-width: 1672px;
+    background-image: url(/images/the_moving_shelf.png);
+    animation: scroll 30s linear infinite normal;
+}
+
+#shelf2{
+    --shelf-width: 1672px;
+    background-image: url(/images/moving_shelf_3.png);
+    animation: scroll 60s linear infinite reverse;
+}
+
+#shelf3{
+    --shelf-width: 1672px;    
+    background-image: url(/images/moving_shelf_2.png);
+    animation: scroll 40s linear infinite normal;
+
+}
+
+#shelf1, #shelf2, #shelf3 {
+    height: 150px;
+    background-repeat: repeat-x;
+    background-size: var(--shelf-width) auto;
+}
 
 main{
     margin: 0;
@@ -72,25 +100,15 @@ main{
 
 }
 
-#shelf1{
-    background-image: url("../images/the_moving_shelf.png");
-    background-repeat: repeat-x;
-    animation: scroll 30s linear infinite normal;
-    padding-top: 10px;
-    
-    text-align: center;
-    align-content: center;
-}
-
 main p{
     text-align: center;
-    margin: 7.5px 150px;
+    margin: 7.5px 10.98%;
 }
 
 #intro {
     background-color: #a37b40dc;
-    margin-left: 36%;
-    margin-right: 36%;
+    width: 28%;
+    margin: auto;
     padding-top: 4px;
     padding-bottom: 4px;
     border: #a37c40 solid;
@@ -98,39 +116,46 @@ main p{
     color: #a6d8d4;
 }
 
-#shelf2{
-    background-image: url("../images/moving_shelf_3.png");
-    background-repeat: repeat-x;
-    animation: scroll 60s linear infinite reverse;
-}
-
-#shelf3{
-    background-image: url("../images/moving_shelf_2.png");
-    background-repeat: repeat-x;
-    animation: scroll 40s linear infinite normal;
-    margin-bottom: -200px;
-}
-
 #menu{
     background-image: url("../images/library-card.png");
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
     margin-left: -25px;
-    height: 900px;
+    height: 65.89vw;
+
+    position: relative;
+    width: 100%;
+    aspect-ratio: 1366/900;
 }
 #menu p{
     margin-top:5px;
     color: #ECDDAD;
 }
 #menu h4{
-    margin-top: 260px;
-    margin-left: 400px;
-    padding-right: 540px;
+    position:absolute;
+    top: 29%;
+    left: 29.28%;
+    right: 31.19%;
+
+    margin: 0;
+    padding: 0;
 }
 
-#full-catalog-button{
-    margin-top: 70px;
-    margin-left: -270px;
+#menu h4 {
+    font-size: clamp(10px, 1.17vw, 24px);
 }
 
-#add-book-button{
-    margin-left: 0px;
+#menu-buttons button {
+    font-size: clamp(9px, 0.98vw, 20px);
+}
+
+#menu-buttons {
+    position: absolute;
+    top: 45%;
+    left: 50%;
+    transform: translateX(-50%);
+
+    display: flex;
+    justify-content: center;
+    gap: 10px;
 }
