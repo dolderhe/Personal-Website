@@ -150,9 +150,9 @@ main p{
 #menu-buttons {
     display:grid;
     margin-left: 28%;
-    height: 500px;
-    grid-template-rows: 59.5fr 9.5fr 3.25fr 9.5fr 2.25fr 9.5fr;
-    width: 30%;
+    margin-right:64%;
+    height: 56%;
+    grid-template-rows: 60fr 9.5fr 3.25fr 9.5fr 2.25fr 9.5fr;
 }
 
 #full-catalog-button,
@@ -168,7 +168,7 @@ main p{
 
 #full-catalog-button {
     height: 80%;
-    width: 25%;
+    width: 100%;
     grid-row: 2/3;
 }
 
@@ -178,12 +178,12 @@ main p{
 
 #add-book-button {
     height: 80%;
-    width: 25%;
+    width: 100%;
     grid-row: 4/5;
 }
 
 #add-review-button {
     height: 80%;
-    width: 25%;
+    width: 100%;
     grid-row: 6/7;
 }
