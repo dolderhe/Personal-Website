@@ -20,12 +20,14 @@ nav{
 
 
 
-#nav-buttons{
+#nav-buttons {
     grid-column: 2;
-    justify-content: center;
-    align-content: space-around;
     display: grid;
-    grid-template-columns: 50% 1fr 1fr 1fr;
+    grid-template-columns: repeat(3, 1fr);
+    align-items: center;
+    gap: 15px;
+    margin-right: 20px;
+    justify-self: end;
 }
 
 nav h1{
@@ -41,34 +43,18 @@ nav h1{
     height: 75px;
 }
 
-#catalog{
+#nav-buttons a {
     text-decoration: none;
-    grid-column: 2/3;
+    color: #582707;
+    padding: 10px 20px;
+    text-align: center;
+    border-radius: 5px;
+    white-space: nowrap;
 }
 
-#add-review{
-    text-decoration: none;
-        
-}
-#add-book{
-    text-decoration: none;
-
-}
-
-#catalog:hover{
-    text-decoration: none;
+#nav-buttons a:hover {
     background-color: #3e75999d;
-    border: #3e75999d solid 2px;
-    padding: 3px;
 }
-
-#add-review:hover{
-    text-decoration: none;        
-}
-#add-book:hover{
-    text-decoration: none;
-}
-
 
 
 @keyframes scroll {
