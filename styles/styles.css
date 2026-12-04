@@ -22,9 +22,10 @@ nav{
 
 #nav-buttons{
     grid-column: 2;
-    display: flex;
     justify-content: center;
     align-content: space-around;
+    display: grid;
+    grid-template-columns: 50% 1fr 1fr 1fr;
 }
 
 nav h1{
@@ -38,24 +39,36 @@ nav h1{
     margin-top: 3px;
     width: 100px;
     height: 75px;
-
-    /*
-    color
-    tak webkit tak stroke thikness color
-    paint tak order stroke fill
-    font tak weight*/
 }
 
 #catalog{
-    
+    text-decoration: none;
+    grid-column: 2/3;
 }
 
 #add-review{
-    
+    text-decoration: none;
+        
 }
 #add-book{
+    text-decoration: none;
 
 }
+
+#catalog:hover{
+    text-decoration: none;
+    background-color: #3e75999d;
+    border: #3e75999d solid 2px;
+    padding: 3px;
+}
+
+#add-review:hover{
+    text-decoration: none;        
+}
+#add-book:hover{
+    text-decoration: none;
+}
+
 
 
 @keyframes scroll {
@@ -170,20 +183,66 @@ main p{
     height: 80%;
     width: 100%;
     grid-row: 2/3;
+
 }
 
 #full-catalog-button a{
     margin-bottom: 5px;
+    text-decoration: none;
+    color:#4b3e15;
 }
 
 #add-book-button {
     height: 80%;
     width: 100%;
     grid-row: 4/5;
+    text-decoration: none;
+}
+
+#add-book-button a{
+    text-decoration: none;
+    color:#4b3e15;
 }
 
 #add-review-button {
     height: 80%;
     width: 100%;
     grid-row: 6/7;
+    text-decoration: none;
+}
+
+#add-review-button a{
+    text-decoration: none;
+    color:#4b3e15;
+}
+
+footer{
+    height: 150px;
+    background-color: #a37c40;
+}
+
+footer h1{
+    padding: 10px;
+}
+
+footer p{
+    padding: 10px;
+    padding-top: -10px;
+    font-size: 20px;
+}
+
+
+
+#catalog-menu{
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+}
+
+#catalog-menu-content{
+    grid-column: 1/2;
+}
+
+#bookshelf{
+    grid-column: 2/3;
+    background-image: url(../images/flowing_bookshelf_background.png);
 }
