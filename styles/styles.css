@@ -235,5 +235,59 @@ footer p{
     background-size: cover;
     background-position: center;
     background-repeat: repeat-y;
-    height: 600px;
+    height: 100%;
+}
+
+#catalog-menu-content {
+    padding: 25px;
+}
+
+#catalog-search {
+    display: grid;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+#catalog-search fieldset {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 15px;
+    align-items: center;
+    padding: 20px;
+    border: 2px solid #a37c40;
+    border-radius: 8px;
+}
+
+#catalog-search legend {
+    font-weight: bold;
+    padding: 0 10px;
+    color: #582707;
+}
+
+#catalog-search input,
+#catalog-search select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #a37c40;
+    border-radius: 5px;
+    font: inherit;
+}
+
+#search-buttons {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+}
+
+#search-buttons button {
+    padding: 10px 20px;
+    background-color: #b9cdda;
+    color: #582707;
+    border: 1px solid #582707;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#search-results {
+    margin-top: 30px;
 }
