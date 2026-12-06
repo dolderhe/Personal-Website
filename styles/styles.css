@@ -366,3 +366,88 @@ footer p{
     color: #582707;
     padding: 0 12px;
 }
+
+
+/* FORM INPUTS */
+
+#add-book-form label {
+    font-weight: 500;
+}
+
+#add-book-form input:not([type="checkbox"]):not([type="radio"]),
+#add-book-form select,
+#add-book-form textarea {
+    width: 100%;
+    padding: 12px;
+
+    border: 1px solid #b9aa8d;
+    border-radius: 6px;
+    background-color: #fffdf8;
+
+    color: #582707;
+    font: inherit;
+}
+
+#add-book-form textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+#add-book-form input::placeholder,
+#add-book-form textarea::placeholder {
+    color: #998c78;
+}
+
+#add-book-form input:focus,
+#add-book-form select:focus,
+#add-book-form textarea:focus {
+    outline: 2px solid #a37c40;
+    outline-offset: 2px;
+}
+
+/* CHECKBOX GROUPS */
+
+#add-book-form h3 {
+    grid-column: 1 / -1;
+    font-size: 1.1rem;
+    margin-top: 5px;
+}
+
+.checkbox-grid {
+    grid-column: 1 / -1;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+}
+
+.checkbox-grid label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    padding: 10px;
+    border: 1px solid #d9c9a8;
+    border-radius: 6px;
+    background-color: #fffdf8;
+
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.checkbox-grid label:hover {
+    background-color: #b9cdda;
+}
+
+.checkbox-grid input[type="checkbox"] {
+    width: 17px;
+    height: 17px;
+    flex-shrink: 0;
+    accent-color: #a37c40;
+    cursor: pointer;
+}
+
+.checkbox-grid label:has(input:checked) {
+    background-color: #a6d8d4;
+    border-color: #582707;
+}
