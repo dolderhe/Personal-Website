@@ -14,8 +14,8 @@
                 <a href="../index.html"><img id ="logo-img" src ="../images/logo.png" alt ="My Logo"></a>
             </div>
             <div id = "nav-buttons">
-                <a id="catalog" href="/pages/catalog.html">catalog</a>
-                <a id="add-book" href="/pages/add-book.html">add-book</a>
+                <a id="catalog" href="/pages/catalog.html">Catalog</a>
+                <a id="add-book" href="/pages/add-book.html">Add a Book</a>
             </div>
         </nav>
     </header>
@@ -24,21 +24,99 @@
 <h2>Add a New Book</h2>
 <p>Have a new addition to your collection? Enter its information below to keep your personal library organized and up to date.</p>
 
-Forms Fields:
-•	Book Title
-•	Author
-•	Genre
-•	Physical or Digital Format
-•	Cover Type (if applicable)
-•	Acquisition Date
-•	Acquisition Source
-•	Storage Location
-•	Book Cover Image (optional)
+<form id="catalog-search">
 
-<button>Add Book to Library</button>
+                <fieldset id="search-fields">
+                    <legend>Essentials</legend>
 
-<p>Your book has been successfully added to your library!</p>
+                    <label for="book-title">Book Title</label>
+                    <input type="search" id="book-title"
+                        name="title" placeholder="Enter book title">
 
+                    <label for="author">Author</label>
+                    <input type="search" id="author"
+                        name="author" placeholder="Enter author">
+
+                    <label for="year-published">Publication Year</label>
+                    <input type="number" id="year-published"
+                        name="year_published" placeholder="e.g. 1954">
+    
+                </fieldset>
+
+                <fieldset id="filter-fields">
+                    <legend>More Details</legend>
+
+                    <label for="sort-by">Genre</label>
+                        <input type="checkbox" id="physical" name="physical">
+                        <label for="physical">Fantasy</label><br>
+                        <input type="checkbox" id="vehicle2" name="digital">
+                        <label for="digital">Young Adult</label><br>
+                        <input type="checkbox" id="audiobook" name="audiobook">
+                        <label for="audiobook">Science Fiction</label>
+                        <input type="checkbox" id="physical" name="physical">
+                        <label for="physical">Mystery</label><br>
+                        <input type="checkbox" id="vehicle2" name="digital">
+                        <label for="digital">Horror</label><br>
+                        <input type="checkbox" id="audiobook" name="audiobook">
+                        <label for="audiobook">History</label>
+                        <input type="checkbox" id="physical" name="physical">
+                        <label for="physical">Religion</label><br>
+                        <input type="checkbox" id="vehicle2" name="digital">
+                        <label for="digital">Historical Fiction</label><br>
+                        <input type="checkbox" id="audiobook" name="audiobook">
+                        <label for="audiobook">Classics</label>
+                        <input type="checkbox" id="physical" name="physical">
+                        <label for="physical">Fiction</label><br>
+                        <input type="checkbox" id="vehicle2" name="digital">
+                        <label for="digital">Literary Non-Fiction</label><br>
+                        <input type="checkbox" id="audiobook" name="audiobook">
+                        <label for="audiobook">Self Help</label>
+                        <input type="checkbox" id="physical" name="physical">
+                        <label for="physical">Drama</label><br>
+                        <input type="checkbox" id="vehicle2" name="digital">
+                        <label for="digital">Writing</label><br>
+                        <input type="checkbox" id="audiobook" name="audiobook">
+                        <label for="audiobook">Distopian Fiction</label>
+
+                    <label for="sort-by">Book Format</label>
+                        <input type="checkbox" id="physical" name="physical">
+                        <label for="physical">Physical</label><br>
+                        <input type="checkbox" id="vehicle2" name="digital">
+                        <label for="digital">Digital</label><br>
+                        <input type="checkbox" id="audiobook" name="audiobook">
+                        <label for="audiobook">Audiobook</label>
+
+
+                        <!--Add an IF style statement where if "physical" is selected then another form appears
+                        that gives the cover type option-->
+
+
+                    <label for="sort-by">Book Review</label>
+                        <input type="search" id="book-review"
+                        name="review-text" placeholder="This book...">
+
+
+                </fieldset>
+
+                <fieldset>
+                    <legend>Acquisition</legend>
+                        <label for="sort-by">Acquisition Location</label>
+                            <input type="text" id="acquisition_location"
+                            name="location_name" placeholder="Amazon, Kindle, Public Library, etc.">
+                        <label for="sort-by">Acquisition Date</label>
+                            <input type="date" id="acquisition_date"
+                            name="acquisition_date">
+                        <label for="sort-by">Acquisition Source</label>
+                            <input type="text" id="acquisition_source"
+                            name="acquisition_source" placeholder="From parents, teacher, friend, wedding, etc.">
+                </fieldset>
+
+                <div id="search-buttons">
+                    <button type="submit">Add Book</button>
+                </div>
+
+            </form>
+        </div>
     </main>
 </body>
 </html>
