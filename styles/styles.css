@@ -451,3 +451,42 @@ footer p{
     background-color: #a6d8d4;
     border-color: #582707;
 }
+
+
+/* FORM BUTTONS */
+
+#add-book-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+#add-book-buttons button {
+    font: inherit;
+    font-weight: bold;
+    padding: 15px 30px;
+    border-radius: 8px;
+    border: 1px solid #582707;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+#add-book-buttons button[type="submit"] {
+    background-color: #582707;
+    color: #faf4e4;
+    flex: 2;
+}
+
+#add-book-buttons button[type="submit"]:hover {
+    background-color: #a37c40;
+}
+
+#add-book-buttons button[type="reset"] {
+    background-color: #b9cdda;
+    color: #582707;
+    flex: 1;
+}
+
+#add-book-buttons button[type="reset"]:hover {
+    background-color: #a6d8d4;
+}
