@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>MyLibrary</title>
-    <link rel="stylesheet" href="/styles/styles.css">
+    <link rel="stylesheet" href="../styles/styles.css">
 </head>
 <body>
     <header>
@@ -14,17 +14,17 @@
                 <a href="../index.html"><img id ="logo-img" src ="../images/logo.png" alt ="My Logo"></a>
             </div>
             <div id = "nav-buttons">
-                <a id="catalog" href="/pages/catalog.html">Catalog</a>
-                <a id="add-book" href="/pages/add-book.html">Add a Book</a>
+                <a id="catalog" href="../pages/catalog.html">Catalog</a>
+                <a id="add-book" href="../pages/add-book.html">Add a Book</a>
             </div>
         </nav>
     </header>
-    <main>
+    <main id="add-book-page">
         <h1>Add to Catalog</h1>
 <h2>Add a New Book</h2>
 <p>Have a new addition to your collection? Enter its information below to keep your personal library organized and up to date.</p>
 
-<form id="catalog-search">
+<form id="add-book-form">
 
                 <fieldset id="search-fields">
                     <legend>Essentials</legend>
@@ -46,54 +46,100 @@
                 <fieldset id="filter-fields">
                     <legend>More Details</legend>
 
-                    <label for="sort-by">Genre</label>
-                        <input type="checkbox" id="physical" name="physical">
-                        <label for="physical">Fantasy</label><br>
-                        <input type="checkbox" id="vehicle2" name="digital">
-                        <label for="digital">Young Adult</label><br>
-                        <input type="checkbox" id="audiobook" name="audiobook">
-                        <label for="audiobook">Science Fiction</label>
-                        <input type="checkbox" id="physical" name="physical">
-                        <label for="physical">Mystery</label><br>
-                        <input type="checkbox" id="vehicle2" name="digital">
-                        <label for="digital">Horror</label><br>
-                        <input type="checkbox" id="audiobook" name="audiobook">
-                        <label for="audiobook">History</label>
-                        <input type="checkbox" id="physical" name="physical">
-                        <label for="physical">Religion</label><br>
-                        <input type="checkbox" id="vehicle2" name="digital">
-                        <label for="digital">Historical Fiction</label><br>
-                        <input type="checkbox" id="audiobook" name="audiobook">
-                        <label for="audiobook">Classics</label>
-                        <input type="checkbox" id="physical" name="physical">
-                        <label for="physical">Fiction</label><br>
-                        <input type="checkbox" id="vehicle2" name="digital">
-                        <label for="digital">Literary Non-Fiction</label><br>
-                        <input type="checkbox" id="audiobook" name="audiobook">
-                        <label for="audiobook">Self Help</label>
-                        <input type="checkbox" id="physical" name="physical">
-                        <label for="physical">Drama</label><br>
-                        <input type="checkbox" id="vehicle2" name="digital">
-                        <label for="digital">Writing</label><br>
-                        <input type="checkbox" id="audiobook" name="audiobook">
-                        <label for="audiobook">Distopian Fiction</label>
+                    <h3>Genre</h3>
 
-                    <label for="sort-by">Book Format</label>
-                        <input type="checkbox" id="physical" name="physical">
-                        <label for="physical">Physical</label><br>
-                        <input type="checkbox" id="vehicle2" name="digital">
-                        <label for="digital">Digital</label><br>
-                        <input type="checkbox" id="audiobook" name="audiobook">
-                        <label for="audiobook">Audiobook</label>
+                    <div class="checkbox-grid">
+                        <label>
+                            <input type="checkbox" name="genre" value="fantasy">
+                            Fantasy
+                        </label>
+                        <label>
+                            <input type="checkbox" name="genre" value="young-adult">
+                            Young Adult
+                        </label>
+                        <label>
+                            <input type="checkbox" name="genre" value="science-fiction">
+                            Science Fiction
+                        </label>
+                        <label>
+                            <input type="checkbox" name="genre" value="mystery">
+                            Mystery
+                        </label>
+                        <label>
+                            <input type="checkbox" name="genre" value="horror">
+                            Horror
+                        </label>
+                        <label>
+                            <input type="checkbox" name="genre" value="history">
+                            History
+                        </label>
+                        <label>
+                            <input type="checkbox" name="genre" value="religion">
+                            Religion
+                        </label>
+                        <label>
+                            <input type="checkbox" name="genre" value="historical-fiction">
+                            Historical Fiction
+                        </label>
+                        <label>
+                            <input type="checkbox" name="genre" value="classics">
+                            Classics
+                        </label>
+                        <label>
+                            <input type="checkbox" name="genre" value="fiction">
+                            Fiction
+                        </label>
+                        <label>
+                            <input type="checkbox" name="genre" value="literary-non-fiction">
+                            Literary Non-Fiction
+                        </label>
+                        <label>
+                            <input type="checkbox" name="genre" value="self-help">
+                            Self Help
+                        </label>
+                        <label>
+                            <input type="checkbox" name="genre" value="drama">
+                            Drama
+                        </label>
+                        <label>
+                            <input type="checkbox" name="genre" value="writing">
+                            Writing
+                        </label>
+                        <label>
+                            <input type="checkbox" name="genre" value="dystopian-fiction">
+                            Dystopian Fiction
+                        </label>
+                    </div>
 
+                    <h3>Book Format</h3>
 
-                        <!--Add an IF style statement where if "physical" is selected then another form appears
-                        that gives the cover type option-->
+                    <div class="checkbox-grid">
 
+                        <label>
+                            <input type="checkbox" name="book_type" value="physical">
+                            Physical
+                        </label>
 
-                    <label for="sort-by">Book Review</label>
-                        <input type="search" id="book-review"
-                        name="review-text" placeholder="This book...">
+                        <label>
+                            <input type="checkbox" name="book_type" value="digital">
+                            Digital
+                        </label>
+
+                        <label>
+                            <input type="checkbox" name="book_type" value="audiobook">
+                            Audiobook
+                        </label>
+
+                    </div>
+
+<!--Add an IF style statement where if "physical" is selected then another form appears that gives the cover type option-->
+
+                    <label for="book-review">Book Review</label>
+
+                    <textarea id="book-review"
+                            name="review-text"
+                            rows="5"
+                            placeholder="Share your thoughts about this book..."></textarea>
 
 
                 </fieldset>
