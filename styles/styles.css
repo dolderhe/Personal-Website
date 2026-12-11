@@ -546,3 +546,43 @@ footer p{
     right: 0;
     transform: scale(-1, -1);
 }
+
+/* HOMEPAGE POPUP PREVIEWS */
+
+#menu {
+    position: relative;
+}
+
+.page-preview {
+    position: absolute;
+
+    width: 38%;
+    height: auto;
+
+    left: 76%;
+    top: 14%;
+
+    opacity: 0;
+    visibility: hidden;
+
+    transform: translateX(-30px) scale(0.85);
+    transform-origin: left center;
+
+    transition: opacity 0.3s ease,
+                transform 0.4s ease,
+                visibility 0.3s;
+
+    pointer-events: none;
+    z-index: 10;
+}
+
+/* DISPLAY PREVIEWS ON HOVER */
+
+#full-catalog-button:hover #catalog-preview,
+#full-catalog-button:focus-within #catalog-preview,
+#add-book-button:hover #add-book-preview,
+#add-book-button:focus-within #add-book-preview {
+    opacity: 1;
+    visibility: visible;
+    transform: translateX(0) scale(1);
+}
