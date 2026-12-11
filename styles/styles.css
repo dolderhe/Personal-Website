@@ -205,6 +205,7 @@ nav h1{
 footer{
     height: 150px;
     background-color: #a37c40;
+    text-align: center;
 }
 
 footer h1{
@@ -489,4 +490,51 @@ footer p{
 
 #add-book-buttons button[type="reset"]:hover {
     background-color: #a6d8d4;
+}
+
+
+/* DECORATIVE VINES */
+
+#add-book-page {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+}
+
+.vine {
+    position: absolute;
+
+    width: clamp(70px, 15vw, 220px);
+    aspect-ratio: 200 / 250;
+
+    background-image: url("../images/corner-vine.svg");
+    background-size: contain;
+    background-repeat: no-repeat;
+
+    pointer-events: none;
+    opacity: 0.85;
+    z-index: -1;
+}
+
+.top-left {
+    top: 0;
+    left: 0;
+}
+
+.top-right {
+    top: 0;
+    right: 0;
+    transform: scaleX(-1);
+}
+
+.bottom-left {
+    bottom: 0;
+    left: 0;
+    transform: scaleY(-1);
+}
+
+.bottom-right {
+    bottom: 0;
+    right: 0;
+    transform: scale(-1, -1);
 }
